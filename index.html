@@ -7,8 +7,9 @@
 <meta name="description" content="We help Newport, RI service businesses — water damage, HVAC, roofing, plumbing — rank in the map pack, get more calls, and show up in AI answers. No ad spend required.">
 <style>
   :root{
-    --bg:#0b1020; --bg2:#111833; --card:#151d3d; --text:#e8ecf8; --muted:#9aa5c8;
-    --accent:#4f8cff; --accent2:#22d3a5; --border:#22305c; --radius:14px;
+    --bg:#f8fafc; --bg2:#eef2f7; --card:#ffffff; --text:#1e293b; --muted:#5b6b83;
+    --accent:#2563eb; --accent2:#0d9488; --border:#e2e8f0; --radius:14px;
+    --nav-shadow:0 1px 0 rgba(15,23,42,.06),0 4px 16px rgba(15,23,42,.05);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -16,18 +17,18 @@
   a{color:var(--accent);text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
   /* NAV */
-  nav{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);box-shadow:var(--nav-shadow)}
   .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
   .logo{font-weight:800;font-size:1.15rem;letter-spacing:.3px}
   .logo span{color:var(--accent)}
   .nav-links{display:flex;gap:26px;align-items:center;font-size:.92rem;color:var(--muted)}
-  .nav-links a:hover{color:#fff}
+  .nav-links a:hover{color:var(--text)}
   .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:11px 22px;border-radius:999px;font-size:.95rem;transition:.2s}
-  .btn:hover{background:#3a74e8;color:#fff}
+  .btn:hover{background:#1d4ed8;color:#fff}
   .btn-ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
-  .btn-ghost:hover{background:var(--card)}
+  .btn-ghost:hover{background:var(--bg2)}
   /* HERO */
-  .hero{padding:110px 0 90px;background:linear-gradient(180deg,rgba(11,16,32,.74),rgba(11,16,32,.92)),radial-gradient(800px 400px at 20% -10%,rgba(26,42,94,.5) 0%,transparent 60%),url('images/hero.jpg') center/cover no-repeat,var(--bg)}
+  .hero{padding:110px 0 90px;background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(248,250,252,.95)),radial-gradient(800px 400px at 20% -10%,rgba(37,99,235,.12) 0%,transparent 60%),url('images/hero.jpg') center/cover no-repeat,var(--bg)}
   .hero h1{font-size:2.7rem;line-height:1.15;max-width:760px;letter-spacing:-.5px}
   .hero h1 em{font-style:normal;color:var(--accent2)}
   .hero p.sub{color:var(--muted);font-size:1.15rem;max-width:640px;margin:20px 0 32px}
@@ -60,7 +61,7 @@
   /* PRICING */
   .pricing{background:linear-gradient(180deg,var(--bg2),var(--bg))}
   .price-card{display:flex;flex-direction:column;gap:8px;position:relative;padding-top:28px}
-  .price-card.pop{border-color:var(--accent);box-shadow:0 0 0 1px rgba(79,140,255,.4),0 10px 34px rgba(0,0,0,.35)}
+  .price-card.pop{border-color:var(--accent);box-shadow:0 0 0 1px rgba(37,99,235,.3),0 10px 34px rgba(15,23,42,.12)}
   .pop-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.5px;padding:4px 14px;border-radius:999px;white-space:nowrap}
   .plan-name{font-weight:800;font-size:1.05rem;color:var(--accent2)}
   .price{font-size:2.4rem;font-weight:800;letter-spacing:-.5px;line-height:1.1}
@@ -73,7 +74,7 @@
   .feats li.no::before{content:"—";color:var(--muted)}
   .price-card .btn{margin-top:auto;text-align:center}
   .intro-note{color:var(--muted);font-size:.88rem;margin-top:14px}
-  .free-strip{background:linear-gradient(90deg,rgba(34,211,165,.1),rgba(79,140,255,.1));border:1px solid var(--border);border-radius:var(--radius);padding:24px 28px;margin-top:30px}
+  .free-strip{background:linear-gradient(90deg,rgba(13,148,136,.08),rgba(37,99,235,.08));border:1px solid var(--border);border-radius:var(--radius);padding:24px 28px;margin-top:30px}
   .free-strip ul{list-style:none;display:grid;gap:10px;margin-top:6px}
   .free-strip li{color:var(--muted);font-size:.95rem;padding-left:26px;position:relative}
   .free-strip li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
