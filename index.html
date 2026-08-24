@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CaresoGrow — Local SEO for Newport, RI Service Businesses</title>
+<meta name="description" content="We help Newport, RI service businesses — water damage, HVAC, roofing, plumbing — rank in the map pack, get more calls, and show up in AI answers. No ad spend required.">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#111833; --card:#151d3d; --text:#e8ecf8; --muted:#9aa5c8;
+    --accent:#4f8cff; --accent2:#22d3a5; --border:#22305c; --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:.3px}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:26px;align-items:center;font-size:.92rem;color:var(--muted)}
+  .nav-links a:hover{color:#fff}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:11px 22px;border-radius:999px;font-size:.95rem;transition:.2s}
+  .btn:hover{background:#3a74e8;color:#fff}
+  .btn-ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+  .btn-ghost:hover{background:var(--card)}
+  /* HERO */
+  .hero{padding:110px 0 90px;background:linear-gradient(180deg,rgba(11,16,32,.74),rgba(11,16,32,.92)),radial-gradient(800px 400px at 20% -10%,rgba(26,42,94,.5) 0%,transparent 60%),url('images/hero.jpg') center/cover no-repeat,var(--bg)}
+  .hero h1{font-size:2.7rem;line-height:1.15;max-width:760px;letter-spacing:-.5px}
+  .hero h1 em{font-style:normal;color:var(--accent2)}
+  .hero p.sub{color:var(--muted);font-size:1.15rem;max-width:640px;margin:20px 0 32px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero .note{color:var(--muted);font-size:.85rem;margin-top:18px}
+  /* SECTIONS */
+  section{padding:72px 0}
+  .kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.8rem;margin-bottom:10px}
+  h2{font-size:2rem;letter-spacing:-.3px;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:720px;margin-bottom:36px}
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
+  .card h3{font-size:1.12rem;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card .num{color:var(--accent2);font-weight:800;font-size:1.3rem}
+  .svc-img,.case-img{width:100%;object-fit:cover;border-radius:10px;margin-bottom:14px;border:1px solid var(--border);display:block}
+  .svc-img{height:150px}
+  .case-img{height:140px}
+  .why-img{width:100%;max-height:320px;object-fit:cover;border-radius:14px;border:1px solid var(--border);margin:0 0 30px;display:block}
+  .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .badge{background:rgba(79,140,255,.12);color:var(--accent);border:1px solid rgba(79,140,255,.3);padding:4px 12px;border-radius:999px;font-size:.8rem}
+  /* STEPS */
+  .steps .card{padding:30px}
+  .step-label{color:var(--accent2);font-weight:800;font-size:.85rem;letter-spacing:1px}
+  /* RESULTS */
+  .results .card{border-left:3px solid var(--accent)}
+  .tag{display:inline-block;background:rgba(34,211,165,.12);color:var(--accent2);border:1px solid rgba(34,211,165,.3);padding:3px 12px;border-radius:999px;font-size:.78rem;margin-bottom:12px}
+  /* PRICING */
+  .pricing{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .price-card{display:flex;flex-direction:column;gap:8px;position:relative;padding-top:28px}
+  .price-card.pop{border-color:var(--accent);box-shadow:0 0 0 1px rgba(79,140,255,.4),0 10px 34px rgba(0,0,0,.35)}
+  .pop-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.5px;padding:4px 14px;border-radius:999px;white-space:nowrap}
+  .plan-name{font-weight:800;font-size:1.05rem;color:var(--accent2)}
+  .price{font-size:2.4rem;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+  .price span{font-size:.9rem;color:var(--muted);font-weight:600}
+  .plan-desc{color:var(--muted);font-size:.88rem}
+  .feats{list-style:none;margin:6px 0 14px;display:grid;gap:8px}
+  .feats li{font-size:.9rem;color:var(--text);padding-left:24px;position:relative}
+  .feats li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
+  .feats li.no{color:var(--muted);opacity:.65}
+  .feats li.no::before{content:"—";color:var(--muted)}
+  .price-card .btn{margin-top:auto;text-align:center}
+  .intro-note{color:var(--muted);font-size:.88rem;margin-top:14px}
+  .free-strip{background:linear-gradient(90deg,rgba(34,211,165,.1),rgba(79,140,255,.1));border:1px solid var(--border);border-radius:var(--radius);padding:24px 28px;margin-top:30px}
+  .free-strip ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+  .free-strip li{color:var(--muted);font-size:.95rem;padding-left:26px;position:relative}
+  .free-strip li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
+  .free-strip strong{color:var(--text)}
+  .promise{border:1px dashed var(--border);border-radius:var(--radius);padding:24px 28px;margin-top:20px}
+  .promise p{color:var(--muted);font-size:.98rem}
+  .promise p strong{color:var(--text)}
+  .promise .one-time{font-size:.88rem;margin-top:8px}
+  .promise .cta-row{margin-top:18px}
+  .promise .note{color:var(--muted);font-size:.85rem;margin-top:14px}
+  /* FAQ */
+  details{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+  details summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+  footer{border-top:1px solid var(--border);padding:36px 0;color:var(--muted);font-size:.88rem}
+  @media(max-width:820px){.g3,.g2{grid-template-columns:1fr}.hero h1{font-size:2rem}.hero{padding:64px 0}.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <div class="logo"><span>CaresoGrow</span></div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#pricing">Free visibility check</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Newport, RI · Local SEO · Editorial Links</div>
+    <h1>Rank in the map pack, get more calls, and <em>show up in AI answers.</em></h1>
+    <p class="sub">We help Newport, RI service businesses — water damage, HVAC, roofing, plumbing — turn Google and AI search into booked jobs. No ad spend required.</p>
+    <div class="cta-row">
+      <a class="btn" href="#pricing">See plans &amp; pricing</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <p class="note">Free visibility check · Reply within 24 hours · No obligation</p>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="kicker">The problem</div>
+    <h2>Your customers ask Google — and AI — where to go. Are you the answer?</h2>
+    <p class="lead">When a Newport, RI homeowner searches "water damage repair" at 2 AM, the map pack decides who gets the call. Most service businesses are invisible there — and even their own websites aren't written to be quoted by AI.</p>
+    <div class="grid g2">
+      <div class="card"><h3>You lose calls before they happen</h3><p>70%+ of local searches end in a call or visit — but only if you appear in the map pack. If a competitor shows up and you don't, they get the job.</p></div>
+      <div class="card"><h3>AI search is changing the game</h3><p>ChatGPT and Google AI now answer questions directly. If your site isn't structured to be extracted, the AI quotes your competitor instead.</p></div>
+      <div class="card"><h3>Agencies sell you reports, not results</h3><p>40-page audits full of fluff. We run a tighter play: visibility, calls, and proof — measured monthly, in plain numbers.</p></div>
+      <div class="card"><h3>Cheap links are a dead end</h3><p>Directory spam and link farms get ignored or penalized. What actually moves local rankings is authority — earned from publishers people read.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="kicker">Services</div>
+    <h2>Everything a local business needs to be found</h2>
+    <p class="lead">Three disciplines, one goal: more booked jobs from search.</p>
+    <div class="grid g3">
+      <div class="card">
+        <img class="svc-img" src="images/svc-map.jpg" alt="Local SEO and Google Business Profile optimization for Newport, RI businesses" loading="lazy">
+        <div class="num">01</div>
+        <h3>Local SEO &amp; Google Business Profile</h3>
+        <p>Map pack rankings, citation cleanup, review generation, and service-area strategy for Newport, RI neighborhoods.</p>
+        <div class="badges"><span class="badge">Map pack</span><span class="badge">Citations</span><span class="badge">Reviews</span></div>
+      </div>
+      <div class="card">
+        <img class="svc-img" src="images/svc-content.jpg" alt="Service pages and content written for AI search and featured snippets" loading="lazy">
+        <div class="num">02</div>
+        <h3>Content built for AI search (AEO)</h3>
+        <p>Service pages and answers written so ChatGPT, Perplexity, and Google AI quote you — not your competitor.</p>
+        <div class="badges"><span class="badge">AI answers</span><span class="badge">Service pages</span><span class="badge">FAQ</span></div>
+      </div>
+      <div class="card">
+        <img class="svc-img" src="images/svc-links.jpg" alt="Editorial backlinks earned through real outreach to publishers" loading="lazy">
+        <div class="num">03</div>
+        <h3>Editorial link building</h3>
+        <p>Earned links from Newport, RI publishers, industry sites, and local media — placed through real outreach, not link farms.</p>
+        <div class="badges"><span class="badge">Local media</span><span class="badge">Industry sites</span><span class="badge">White-hat</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap steps">
+    <div class="kicker">How it works</div>
+    <h2>Three steps. Zero busywork.</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div class="step-label">STEP 01</div>
+        <h3>Free visibility audit</h3>
+        <p>We analyze your map pack position, Google Business Profile, citations, backlinks, and keyword gaps. You get the three fixes that matter most — in plain English, within 48 hours.</p>
+      </div>
+      <div class="card">
+        <div class="step-label">STEP 02</div>
+        <h3>We build and execute</h3>
+        <p>Profile optimization, review system, local content, and editorial outreach — one focused plan, executed month by month. You get weekly status updates.</p>
+      </div>
+      <div class="card">
+        <div class="step-label">STEP 03</div>
+        <h3>You get calls — and proof</h3>
+        <p>Rankings, tracked phone calls, and booked jobs, reported monthly. If visibility doesn't improve in 90 days, we keep working until it does.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="kicker">Why we're different</div>
+    <h2>Most agencies sell links. We earn them.</h2>
+    <p class="lead">Editorial backlinks only come from relationships — every link we place starts as a personal email to a real editor, written by a person.</p>
+    <img class="why-img" src="images/why-team.jpg" alt="CaresoGrow team working on a local SEO campaign" loading="lazy">
+    <div class="grid g3">
+      <div class="card"><h3>Local publishers only</h3><p>Local news, industry blogs, and community sites your Newport, RI customers actually read. Local relevance beats generic authority.</p></div>
+      <div class="card"><h3>White-hat, fully reported</h3><p>Every placement is disclosed and documented with the URL and publisher. No link farms, no private blog networks, no shortcuts.</p></div>
+      <div class="card"><h3>Built on a real outreach engine</h3><p>The same disciplined email outreach that earns US editorial links for brands — now pointed at Newport, RI local publishers for service businesses.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap results">
+    <div class="kicker">Results</div>
+    <h2>Proof over promises</h2>
+    <p class="lead">We're running our first Newport, RI pilot cohort now. Case studies with real numbers — map rankings, call volume, booked jobs — will land here as they close.</p>
+    <div class="grid g3">
+      <div class="card"><img class="case-img" src="images/case-water.jpg" alt="Water damage restoration technician at work" loading="lazy"><span class="tag">CASE 01</span><h3>Water damage · Newport, RI</h3><p>Pilot client in progress — tracking map pack position and 24/7 call volume. Full case study publishing on completion.</p></div>
+      <div class="card"><img class="case-img" src="images/case-hvac.jpg" alt="HVAC technician servicing equipment" loading="lazy"><span class="tag">CASE 02</span><h3>HVAC · Newport, RI</h3><p>Pilot client in progress — tracking seasonal keyword rankings and booking calls. Full case study publishing on completion.</p></div>
+      <div class="card"><img class="case-img" src="images/case-roof.jpg" alt="Modern home exterior for roofing services" loading="lazy"><span class="tag">CASE 03</span><h3>Roofing · Newport, RI</h3><p>Pilot client in progress — tracking quote-form submissions and map pack visibility. Full case study publishing on completion.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <div class="wrap">
+    <div class="kicker">Plans &amp; pricing</div>
+    <h2>Three service levels — pick the fit.</h2>
+    <p class="lead">Month to month. Cancel anytime. Every plan comes with our promise: action every month, real data reports, and a 90-day results review.</p>
+    <div class="grid g3">
+      <div class="card price-card">
+        <div class="plan-name">Starter</div>
+        <div class="price">$349<span>/mo</span></div>
+        <p class="plan-desc">Get your Google listing complete and optimized — the fastest win for a Newport, RI business.</p>
+        <ul class="feats">
+          <li>Google listing complete &amp; optimized</li>
+          <li>AI-processed photo gallery (20+)</li>
+          <li>Review system (invite + reply)</li>
+          <li>Monthly action report</li>
+          <li class="no">Local landing pages</li>
+          <li class="no">Monthly ranking report vs competitors</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:caresotin@gmail.com">Start with Starter</a>
+      </div>
+      <div class="card price-card pop">
+        <div class="pop-badge">Most popular</div>
+        <div class="plan-name">Standard</div>
+        <div class="price">$599<span>/mo</span></div>
+        <p class="plan-desc">Everything in Starter, plus local landing pages and competitor rankings — the full local SEO play.</p>
+        <ul class="feats">
+          <li>Everything in Starter</li>
+          <li>Local landing pages (3–5)</li>
+          <li>Monthly ranking report vs competitors</li>
+          <li>Citation &amp; directory setup</li>
+          <li>GBP posts + content updates</li>
+          <li class="no">Content &amp; local links</li>
+        </ul>
+        <a class="btn" href="mailto:caresotin@gmail.com">Start with Standard</a>
+      </div>
+      <div class="card price-card">
+        <div class="plan-name">Full-Care</div>
+        <div class="price">$999<span>/mo</span></div>
+        <p class="plan-desc">Hands-off growth: content, links, competitor monitoring and quarterly strategy — we run it all.</p>
+        <ul class="feats">
+          <li>Everything in Standard</li>
+          <li>Content &amp; local links</li>
+          <li>Competitor monitoring report</li>
+          <li>Quarterly strategy call</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:caresotin@gmail.com">Start with Full-Care</a>
+      </div>
+    </div>
+    <p class="intro-note">First month $299 intro rate · 30-day money-back on your first month · No long contracts</p>
+
+    <div class="free-strip">
+      <div class="kicker">Free things, because trust is earned</div>
+      <ul>
+        <li><strong>Free one-page Google visibility check</strong> — a $299 value. What travelers actually see when they search for you.</li>
+        <li><strong>Free 3-page SEO website</strong> with any annual plan (home / services / contact — extra pages $300).</li>
+        <li><strong>Annual plans:</strong> pay 12 months, get 15 — plus 3 months of competitor monitoring.</li>
+      </ul>
+    </div>
+
+    <div class="promise">
+      <div class="kicker">Our promise</div>
+      <p>We don't promise #1 rankings — anyone who does is lying. We do promise: <strong>action every month, real data reports, a 90-day results review, and a 30-day money-back on your first month.</strong></p>
+      <p class="one-time">One-time options: website audit $299 (free with Standard+) · complete website $2,500–4,500 · 3-page website free with annual plans.</p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:caresotin@gmail.com">Get your free visibility check →</a>
+        <a class="btn btn-ghost" href="#faq">Questions? Read the FAQ</a>
+      </div>
+      <p class="note">We reply within 24 hours. No obligation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">FAQ</div>
+    <h2>Straight answers</h2>
+    <details><summary>Do I need a website for local SEO?</summary><p>You can rank in the map pack without one, but a structured website dramatically improves your chances of ranking for more keywords and being quoted by AI. We include a website-ready setup as part of the plan.</p></details>
+    <details><summary>How fast will I see results?</summary><p>Map pack movement often shows within 4–8 weeks for low-competition service areas. Editorial links compound over 3–6 months. We report everything monthly and keep working until visibility improves.</p></details>
+    <details><summary>Are your links white-hat?</summary><p>Yes. Every placement is earned through personal outreach to real editors and disclosed with the URL and publisher. No link farms, no PBNs, no shortcuts.</p></details>
+    <details><summary>What makes you different from a big agency?</summary><p>We don't sell 40-page reports. You get visibility, calls, and proof — in plain numbers, monthly. And our outreach engine is built for local publishers, not generic directories.</p></details>
+    <details><summary>Do I need to sign a long contract?</summary><p>No. Month to month, cancel anytime. If visibility doesn't improve in 90 days, we keep working until it does.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 CaresoGrow. Local SEO for Newport, RI service businesses. <a href="mailto:caresotin@gmail.com">caresotin@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
